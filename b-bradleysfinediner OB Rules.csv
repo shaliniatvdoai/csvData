@@ -1,0 +1,22 @@
+country,device,tag,os,browser,ssp,unit type,floor,offset number
+United States,Desktop,b-bradleysfinediner,Other,Edge,google_mcm_apac,banner,0.55,1
+United States,Desktop,b-bradleysfinediner,Other,Chrome,google_mcm_apac,banner,0.75,1
+United States,High-End,b-bradleysfinediner,Android,Chrome,google_mcm_apac,banner,0.55,1
+United States,High-End,b-bradleysfinediner,Apple iOS,Safari,google_mcm_apac,banner,0.35,1
+United States,Desktop,b-bradleysfinediner,Other,Safari,google_mcm_apac,banner,0.55,1
+Canada,Desktop,b-bradleysfinediner,Other,Chrome,google_mcm_apac,banner,0.45,1
+United States,High-End,b-bradleysfinediner,Android,WebView,google_mcm_apac,banner,0.55,1
+United States,Desktop,b-bradleysfinediner,Other,Edge,google_mcm_apac,banner,0.5,2
+United States,Desktop,b-bradleysfinediner,Other,Chrome,google_mcm_apac,banner,0.65,2
+United States,High-End,b-bradleysfinediner,Android,Chrome,google_mcm_apac,banner,0.5,2
+United States,High-End,b-bradleysfinediner,Apple iOS,Safari,google_mcm_apac,banner,0.3,2
+United States,Desktop,b-bradleysfinediner,Other,Safari,google_mcm_apac,banner,0.5,2
+Canada,Desktop,b-bradleysfinediner,Other,Chrome,google_mcm_apac,banner,0.4,2
+United States,High-End,b-bradleysfinediner,Android,WebView,google_mcm_apac,banner,0.5,2
+United States,Desktop,b-bradleysfinediner,Other,Edge,google_mcm_apac,banner,0.45,3
+United States,Desktop,b-bradleysfinediner,Other,Chrome,google_mcm_apac,banner,0.6,3
+United States,High-End,b-bradleysfinediner,Android,Chrome,google_mcm_apac,banner,0.45,3
+United States,High-End,b-bradleysfinediner,Apple iOS,Safari,google_mcm_apac,banner,0.25,3
+United States,Desktop,b-bradleysfinediner,Other,Safari,google_mcm_apac,banner,0.45,3
+Canada,Desktop,b-bradleysfinediner,Other,Chrome,google_mcm_apac,banner,0.35,3
+United States,High-End,b-bradleysfinediner,Android,WebView,google_mcm_apac,banner,0.45,3

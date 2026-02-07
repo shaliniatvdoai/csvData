@@ -1,0 +1,16 @@
+country,device,tag,os,browser,ssp,unit type,floor,offset number
+United States,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,5.5,1
+Japan,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,2.25,1
+Canada,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,3.25,1
+Mexico,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,0.7,1
+Australia,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,1.75,1
+United States,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,5,2
+Japan,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,2,2
+Canada,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,3,2
+Mexico,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,0.6,2
+Australia,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,1.5,2
+United States,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,4.5,3
+Japan,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,1.75,3
+Canada,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,2.75,3
+Mexico,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,0.55,3
+Australia,High-End,b-game1-cloudgfun,Apple iOS,WebView,google_mcm_apac,banner,1.25,3
